@@ -24,7 +24,7 @@
 //#define BOARD_BDRING_I2S6A            			//
 //#define BOARD_BDRING_6X               			//
 //#define BOARD_BDRING_I2S_6PACK_EXT_V2 			//
-//#define BOARD_BDRING_6X_V3            			//
+#define BOARD_BDRING_6X_V3            			//
 //#define BOARD_BLACKBOX_X32            			// NOTE: Enable in CMakeLists.txt to set board specific defaults for the core!
 //#define BOARD_BTT_RODENT              			// Uses TMC2160 drivers, untested!
 //#define BOARD_CORGI                   			// 6-axis, external drivers
@@ -76,7 +76,7 @@
 //#define WIFI_SOFTAP             1 // Use Soft AP mode for WiFi.
 //#define ETHERNET_ENABLE         1 // Ethernet streaming. Uses networking plugin.
 //#define BLUETOOTH_ENABLE        1 // Set to 1 for native radio, 2 for HC-05 module.
-//#define SDCARD_ENABLE           1 // Run gcode programs from SD card. Set to 2 to enable YModem upload.
+#define SDCARD_ENABLE           2 // Run gcode programs from SD card. Set to 2 to enable YModem upload.
 //#define LITTLEFS_ENABLE         1 // Enable flash based storage, automatically enabled if WebUI is enabled. Set to 2 to mount as root.
 //#define MPG_ENABLE              1 // Enable MPG interface. Requires a serial stream and means to switch between normal and MPG mode.
                                     // 1: Mode switching is by handshake pin.
@@ -149,7 +149,7 @@
 // of axes can be enabled here.
 //#define X_GANGED            1
 //#define X_AUTO_SQUARE       1
-//#define Y_GANGED            1
+#define Y_GANGED            1
 //#define Y_AUTO_SQUARE       1
 //#define Z_GANGED            1
 //#define Z_AUTO_SQUARE       1
