@@ -108,7 +108,7 @@
 #if N_AUTO_SQUARED
 #define M4_LIMIT_PIN            GPIO_NUM_36 // 2.4
 #else
-#define M4_LIMIT_PIN            GPIO_NUM_34 // 1.4
+//#define M4_LIMIT_PIN            GPIO_NUM_34 // 1.4
 #endif
 #if TRINAMIC_SPI_ENABLE
 #define MOTOR_CSM4_PIN          I2SO(19)
@@ -129,17 +129,17 @@
 
 // Slot #3
 
-#define AUXOUTPUT0_PIN          GPIO_NUM_26 // 3.1 - Spindle PWM
-#define AUXOUTPUT1_PIN          GPIO_NUM_4  // 3.2 - Spindle enable
-#define AUXOUTPUT2_PIN          GPIO_NUM_16 // 3.3 - Spindle direction
-#define AUXOUTPUT3_PIN          GPIO_NUM_27 // 3.4 - Coolant mist
+#define AUXOUTPUT0_PIN          GPIO_NUM_27 //  Spindle PWM
+#define AUXOUTPUT1_PIN GPIO_NUM_26 // Auxiliary output
+//#define AUXOUTPUT2_PIN GPIO_NUM_16 // Spindle direction
+#define AUXOUTPUT3_PIN          GPIO_NUM_4 //  Coolant mist
 
 // Define driver spindle pins, on 10V Spindle module
 #if DRIVER_SPINDLE_ENABLE & SPINDLE_PWM
 #define SPINDLE_PWM_PIN         AUXOUTPUT0_PIN
 #endif
 #if DRIVER_SPINDLE_ENABLE & SPINDLE_DIR
-#define SPINDLE_DIRECTION_PIN   AUXOUTPUT2_PIN
+//#define SPINDLE_DIRECTION_PIN AUXOUTPUT2_PIN
 #endif
 #if DRIVER_SPINDLE_ENABLE & SPINDLE_ENA
 #define SPINDLE_ENABLE_PIN      AUXOUTPUT1_PIN
@@ -164,7 +164,7 @@
 
 // Slot #2
 
-#define AUXINPUT0_PIN           GPIO_NUM_2  // 2.1
+#define AUXINPUT0_PIN           GPIO_NUM_34  // 2.1
 #define AUXINPUT1_PIN           GPIO_NUM_25 // 2.2
 #ifndef M5_LIMIT_PIN
 #define AUXINPUT2_PIN           GPIO_NUM_39 // 2.3
@@ -173,7 +173,7 @@
 #if N_AUTO_SQUARED
 #define AUXINPUT3_PIN           GPIO_NUM_36 // 2.4
 #else
-#define AUXINPUT3_PIN           GPIO_NUM_34 // 1.4
+#define AUXINPUT3_PIN           GPIO_NUM_2 // 1.4
 #endif
 #endif
 
